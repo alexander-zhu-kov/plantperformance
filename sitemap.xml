@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://plantperformance.ru/</loc><lastmod>2026-12-17</lastmod><priority>1.0</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<url><loc>https://plantperformance.ru/alexander-zhukov/</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority><image:image><image:loc>https://plantperformance.ru/img/alexander-zhukov.jpg</image:loc></image:image></url>
+<url><loc>https://plantperformance.ru/</loc><lastmod>2026-12-17</lastmod><priority>1.0</priority><image:image><image:loc>https://plantperformance.ru/img/alexander-zhukov.jpg</image:loc></image:image><image:image><image:loc>https://plantperformance.ru/img/pyatoe-desyatoe-cover.png</image:loc></image:image></url>
+<url><loc>https://plantperformance.ru/pyatoe-desyatoe/</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority><image:image><image:loc>https://plantperformance.ru/img/pyatoe-desyatoe-cover.png</image:loc></image:image></url>
 <url><loc>https://plantperformance.ru/zavod-v-cifrah/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
 <url><loc>https://plantperformance.ru/berezhlivyj-zavod/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
 <url><loc>https://plantperformance.ru/plan-fakt/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
@@ -15,6 +17,5 @@
 <url><loc>https://plantperformance.ru/upravlencheskaya-otchetnost/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
 <url><loc>https://plantperformance.ru/obrazcy/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
 <url><loc>https://plantperformance.ru/ii-na-proizvodstve/</loc><lastmod>2026-12-05</lastmod><priority>0.8</priority></url>
-<url><loc>https://plantperformance.ru/pyatoe-desyatoe/</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
 <url><loc>https://plantperformance.ru/files/pyatoe-desyatoe.pdf</loc></url>
 </urlset>
